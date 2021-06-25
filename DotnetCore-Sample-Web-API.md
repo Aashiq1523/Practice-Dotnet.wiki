@@ -17,4 +17,12 @@
 
 ## Project Folder Structure
 **Solution Name:** DotnetcoreSampleWebAPI
-Projects:
+
+**Projects:**
+* Sample.Dao     - contains Repository classes
+* Sample.Dto     - contains classes to communicate with Database
+* Sample.Model   - contains view models
+* Sample.Service - contains business logic
+* Sample.Util    - contains common utilities for entire application
+* Sample.Web     - contains end points
+
